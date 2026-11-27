@@ -1,0 +1,6 @@
+"-specs=E:/#EditorCodes/ov7670_esp32/ov7670_esp32/.pio/build/lolin32/bootloader/specs/picolibc.specs"
+-Wno-frame-address
+-mlongcalls
+-fno-builtin-memcpy
+-fno-builtin-memset
+-fno-builtin-bzero

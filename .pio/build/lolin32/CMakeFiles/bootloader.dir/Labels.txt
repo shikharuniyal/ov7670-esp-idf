@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+E:/#EditorCodes/ov7670_esp32/ov7670_esp32/.pio/build/lolin32/CMakeFiles/bootloader
+E:/#EditorCodes/ov7670_esp32/ov7670_esp32/.pio/build/lolin32/CMakeFiles/bootloader.rule
+E:/#EditorCodes/ov7670_esp32/ov7670_esp32/.pio/build/lolin32/CMakeFiles/bootloader-complete.rule
+E:/#EditorCodes/ov7670_esp32/ov7670_esp32/.pio/build/lolin32/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+E:/#EditorCodes/ov7670_esp32/ov7670_esp32/.pio/build/lolin32/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+E:/#EditorCodes/ov7670_esp32/ov7670_esp32/.pio/build/lolin32/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+E:/#EditorCodes/ov7670_esp32/ov7670_esp32/.pio/build/lolin32/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+E:/#EditorCodes/ov7670_esp32/ov7670_esp32/.pio/build/lolin32/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+E:/#EditorCodes/ov7670_esp32/ov7670_esp32/.pio/build/lolin32/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+E:/#EditorCodes/ov7670_esp32/ov7670_esp32/.pio/build/lolin32/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

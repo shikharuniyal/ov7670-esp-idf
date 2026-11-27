@@ -1,0 +1,2 @@
+source E:/#EditorCodes/ov7670_esp32/ov7670_esp32/.pio/build/lolin32/bootloader/gdbinit/symbols
+source E:/#EditorCodes/ov7670_esp32/ov7670_esp32/.pio/build/lolin32/bootloader/gdbinit/connect

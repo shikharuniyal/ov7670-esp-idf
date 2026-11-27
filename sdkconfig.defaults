@@ -1,0 +1,17 @@
+# Applied automatically the first time you build (before an sdkconfig file exists).
+# Changed this file later? Delete `sdkconfig` and rebuild so it is applied again.
+
+# Serial port speed for logs AND for the image stream: 921600 baud ~ 92 KB/s.
+# The link could carry ~4.8 grayscale frames/s; the simple capture-then-send loop
+# in main.c gets about 2. The board's CH340 USB chip handles this speed.
+# (The baud rate is only adjustable in the "custom" console mode, hence the first 2 lines.)
+# idf.py monitor automatically follows this speed.
+CONFIG_ESP_CONSOLE_UART_CUSTOM=y
+CONFIG_ESP_CONSOLE_UART_CUSTOM_NUM_0=y
+CONFIG_ESP_CONSOLE_UART_BAUDRATE=921600
+
+# Run the CPU at its full 240 MHz.
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
+
+# 1 ms scheduler tick, so short vTaskDelay() calls are actually short.
+CONFIG_FREERTOS_HZ=1000
